@@ -672,6 +672,10 @@ render();
       var t=document.querySelector('.seg button[data-p="c"]');
       if(t) t.click();
       if(has(C,q)) draw(q);
+      setTimeout(function(){
+        var tgt=(q==='crypto')?document.getElementById('paycard'):document.querySelector('#p-c .wallet');
+        if(tgt) tgt.scrollIntoView({behavior:'auto',block:'start'});
+      },60);
     }
   })();
 })();
